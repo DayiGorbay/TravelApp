@@ -1,5 +1,5 @@
 class TravelModel {
-  TravelModel ({
+  const TravelModel ({
     required this.name,
     required this.location,
     required this.image,
